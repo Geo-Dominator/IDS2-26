@@ -27,7 +27,7 @@ const playlists = [
       { file: "KAT_x_Aku_P_-_Affection_Addiction_ft._POPY_(SynthV_Original_Song).wav", title: "Affection Addiction", artist: "KAT x Aku P", length: "3:46", bpm: 160 },
       { file: "KEYGEN_CHURCH_-_Tenebre_Rosso_Sangue_(ULTRAKILL_Soundtrack).wav", title: "Tenebre Rosso Sangue", artist: "Keygen Church", length: "3:54", bpm: 88 },
       { file: "The_Blue_Stones_-_Shakin'_Off_The_Rust_[Official_Lyric_Video].wav", title: "Shakin' Off The Rust", artist: "The Blue Stones", length: "3:42", bpm: 111 },
-      { file: "the_less_i_know_the_better_but_michael_it's_your_birthday_today_-_Original_Full_Version.wav", title: "The Less I Know The Better", artist: "Vance Joy", length: "3:38", bpm: 117 }
+      { file: "the_less_i_know_the_better_but_michael_it's_your_birthday_today_-_Original_Full_Version.wav", title: "The Less I Know The Better...?", artist: "Vance Joy", length: "3:38", bpm: 117 }
     ]
   },
   {
@@ -581,7 +581,7 @@ function resolveCollisions(width) {
     if (
       obstacle.resolved ||
       obstacle.cleared ||
-      obstacle.x > playerX + 52 + obstacleApproachTolerance ||
+      obstacle.x > playerX + 52 - obstacleApproachTolerance ||
       obstacle.x < playerX - 40
     ) return;
     const now = game.elapsed;
