@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rhythm Runner</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="#" aria-label="Home">Rhythm Runner</a>
+    </header>
+    <main>
+      <section id="home-screen" class="screen">
+        <h1>Rhythm Runner</h1>
+        <p>Run to your music. Avoid obstacles with W, S, A, and D.</p>
+        <button id="enter-button">Choose a mix</button>
+      </section>
+
+      <section id="mix-screen" class="screen hidden">
+        <button data-screen="home">Back</button>
+        <h1>Choose a mix</h1>
+        <div id="mix-grid"></div>
+      </section>
+
+      <section id="track-screen" class="screen hidden">
+        <button data-screen="mix">Back to mixes</button>
+        <h1 id="track-heading">Choose a track</h1>
+        <p id="track-eyebrow"></p>
+        <p id="track-counter"></p>
+        <label for="difficulty-select">Difficulty</label>
+        <select id="difficulty-select">
+          <option value="easy">Easy — slower scrolling</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard — faster scrolling</option>
+        </select>
+        <div id="track-list-label" class="track-list-label"><span>Track</span><span>Tempo</span><span>Length</span></div>
+        <div id="track-list"></div>
+        <h2 id="aside-mix-name"></h2>
+        <p>W: jump over a pit · S: slide under a blockade · A: block a projectile · D: attack an enemy. If obstacles combine, press both shown keys.</p>
+      </section>
+
+      <section id="game-screen" class="screen hidden">
+        <button id="game-back">Back to tracks</button>
+        <button id="pause-button">Pause</button>
+        <h1 id="playing-title">Track title</h1>
+        <p id="playing-artist">Artist</p>
+        <p>Score: <strong id="score-value">000000</strong> · Best: <strong id="best-value">000000</strong></p>
+        <p id="lives-value" aria-label="3 lives">● ● ●</p>
+        <p id="clear-streak">Clear streak: 0/10</p>
+        <div class="game-stage-wrap">
+          <canvas id="game-canvas" aria-label="Rhythm runner game"></canvas>
+          <div id="game-overlay" class="game-overlay hidden">
+            <p id="overlay-eyebrow">Paused</p>
+            <h2 id="overlay-title">Paused</h2>
+            <p id="overlay-copy"></p>
+            <button id="resume-button">Resume</button>
+            <button id="retry-button">Retry</button>
+          </div>
+        </div>
+        <p><span id="stage-track-info">120 BPM · 0:00</span> · <span id="stage-progress">00%</span></p>
+        <p>W: jump · S: slide · A: block · D: attack. If obstacles combine, press both shown keys.</p>
+        <p id="game-status">Ready</p>
+        <button id="sound-button">Sound on</button>
+      </section>
+    </main>
+    <audio id="music-player" preload="metadata"></audio>
+    <footer>Rhythm Runner</footer>
+    <script src="sketch.js"></script>
+  </body>
+</html>
