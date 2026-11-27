@@ -7,7 +7,7 @@ const playlists = [
       { file: "Gorillaz_-_Fire_Flies_(Official_Visualiser).wav", title: "Fire Flies", artist: "Gorillaz", length: "3:52", bpm: 135 },
       { file: "James_E._Gray_-_Modular_Robotics_(Official_Music_Video).wav", title: "Modular Robotics", artist: "James E. Gray", length: "4:21", bpm: 80 },
       { file: "Muse - Knights of Cydonia [HD] - MrMuseLyrics (128k).wav", title: "Knights of Cydonia", artist: "Muse", length: "6:07", bpm: 69 },
-      { file: "Salvage Song.wav", title: "Salvage Song", artist: "Actiongroup", length: "10:45", bpm: 106 }
+      { file: "Red Vox - Stranded.wav", title: "Stranded", artist: "Red Vox", length: "10:45", bpm: 129 }
     ]
   },
   {
