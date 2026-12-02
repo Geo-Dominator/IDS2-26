@@ -5,27 +5,27 @@ const playlists = [
     tracks: [
       { file: "Auf Achse - Franz Ferdinand (128k).wav", title: "Auf Achse", artist: "Franz Ferdinand", length: "4:20", bpm: 125 },
       { file: "Gorillaz_-_Fire_Flies_(Official_Visualiser).wav", title: "Fire Flies", artist: "Gorillaz", length: "3:52", bpm: 135 },
-      { file: "James_E._Gray_-_Modular_Robotics_(Official_Music_Video).wav", title: "Modular Robotics", artist: "James E. Gray", length: "4:21", bpm: 80 },
-      { file: "Muse - Knights of Cydonia [HD] - MrMuseLyrics (128k).wav", title: "Knights of Cydonia", artist: "Muse", length: "6:07", bpm: 69 },
+      { file: "James_E._Gray_-_Modular_Robotics_(Official_Music_Video).wav", title: "Modular Robotics", artist: "James E. Gray", length: "4:21", bpm: 160 },
+      { file: "Muse - Knights of Cydonia [HD] - MrMuseLyrics (128k).wav", title: "Knights of Cydonia", artist: "Muse", length: "6:07", bpm: 138 },
       { file: "Red Vox - Stranded.wav", title: "Stranded", artist: "Red Vox", length: "10:45", bpm: 129 }
     ]
   },
   {
     id: "nyxMix", name: "Nyx Mix", subtitle: "Bugcore Bugcore Bugcore", color: "#f583d6",
     tracks: [
-      { file: "A-Bit_of_Smash_Bros.wav", title: "A Bit of Smash Bros", artist: "Joe Jeremiah", length: "4:07", bpm: 76 },
-      { file: "DELTARUNE_-_REVOLVANIA_(THE_WORLD_REVOLVING_x_Megalovania_Remix).wav", title: "Revolvania", artist: "RetroSpector", length: "4:01", bpm: 95 },
+      { file: "A-Bit_of_Smash_Bros.wav", title: "A Bit of Smash Bros", artist: "Joe Jeremiah", length: "4:07", bpm: 152 },
+      { file: "DELTARUNE_-_REVOLVANIA_(THE_WORLD_REVOLVING_x_Megalovania_Remix).wav", title: "Revolvania", artist: "RetroSpector", length: "4:01", bpm: 190 },
       { file: "Flow_Worms_(Perfect)_-_Bits_&_Bops.wav", title: "Flow Worms", artist: "Bits and Bops", length: "2:07", bpm: 118 },
       { file: "ILLIT_(아일릿)_'체포하겠어_(You’re_Under_Arrest)’_Official_MV.wav", title: "체포하겠어", artist: "ILLIT", length: "3:09", bpm: 146 },
-      { file: "Weird_Al_Yankovic_-_Polka_Face_(Official_4K_Video).wav", title: "Polka Face", artist: "Weird Al Yankovic", length: "4:47", bpm: 85 }
+      { file: "Weird_Al_Yankovic_-_Polka_Face_(Official_4K_Video).wav", title: "Polka Face", artist: "Weird Al Yankovic", length: "4:47", bpm: 170 }
     ]
   },
   {
     id: "tellyMix", name: "Telly Mix", subtitle: "My Personal Favorites", color: "#62d8c8",
     tracks: [
-      { file: "Hi-fi_Rush_OST_Captive_Normals(Rekka_Boss).wav", title: "Captive Normals", artist: "Glass Pyramids", length: "4:15", bpm: 71 },
+      { file: "Hi-fi_Rush_OST_Captive_Normals(Rekka_Boss).wav", title: "Captive Normals", artist: "Glass Pyramids", length: "4:15", bpm: 142 },
       { file: "KAT_x_Aku_P_-_Affection_Addiction_ft._POPY_(SynthV_Original_Song).wav", title: "Affection Addiction", artist: "KAT x Aku P", length: "3:46", bpm: 160 },
-      { file: "KEYGEN_CHURCH_-_Tenebre_Rosso_Sangue_(ULTRAKILL_Soundtrack).wav", title: "Tenebre Rosso Sangue", artist: "Keygen Church", length: "3:54", bpm: 88 },
+      { file: "KEYGEN_CHURCH_-_Tenebre_Rosso_Sangue_(ULTRAKILL_Soundtrack).wav", title: "Tenebre Rosso Sangue", artist: "Keygen Church", length: "3:54", bpm: 176 },
       { file: "The_Blue_Stones_-_Shakin'_Off_The_Rust_[Official_Lyric_Video].wav", title: "Shakin' Off The Rust", artist: "The Blue Stones", length: "3:42", bpm: 111 },
       { file: "the_less_i_know_the_better_but_michael_it's_your_birthday_today_-_Original_Full_Version.wav", title: "The Less I Know The Better...?", artist: "Vance Joy", length: "3:38", bpm: 117 }
     ]
@@ -38,6 +38,43 @@ const playlists = [
       { file: "Hush - Muse (128k).wav", title: "Hush", artist: "Muse", length: "3:56", bpm: 160 },
       { file: "dangerous-corp-w-0-tcix.wav", title: "Dangerous Corp", artist: "MASTER BOOT RECORD", length: "7:14", bpm: 146 },
       { file: "shut-up-and-drive-ievslx.wav", title: "Shut Up And Drive", artist: "Techno Mike", length: "2:39", bpm: 155 }
+    ]
+  },
+  {
+    id: "Geo Mix", name: "Geo Mix", subtitle: "Totally not a Telly Mix 2", color: "#78a9ff",
+    tracks: [
+      { file: "2MUCH2BEAR_-_Five_Nights_at_Frickbear's_3_OST.wav", title: "2MUCH2BEAR", artist: "Five Nights at Frickbear's 3", length: "4:42", bpm: 130 },
+      { file: "Lent_(2023_Remaster).wav", title: "Lent (2023 Remaster)", artist: "Autoheart", length: "3:16", bpm: 102 },
+      { file: "Polite_Fiction_-_Carry_On_(We'll_Be_Here_When_You_Get_Back).wav", title: "Carry On (We'll Be Here When You Get Back)", artist: "Polite Fiction", length: "3:30", bpm: 146 },
+      { file: "Pronoun_Palace_-_Stereotype.wav", title: "Stereotype", artist: "Pronoun Palace", length: "2:14", bpm: 158 },
+      { file: "Ringtone_(gay_little_version)_-_Discord.wav", title: "Ringtone...?", artist: "Discord", length: "2:12", bpm: 142 }
+    ]
+  },
+  {
+    id: "darkMix", name: "Dark Mix", subtitle: "Some might consider these quite Trixy", color: "#746b9e",
+    tracks: [
+      { file: "Fox_Stevenson_-_Victory_Over_Truth_(Official_Audio).wav", title: "Victory Over Truth", artist: "Fox Stevenson", length: "3:13", bpm: 172 },
+      { file: "H.S_-_(Official_Music_Video).wav", title: "H.S", artist: "Tom Cardy", length: "3:55", bpm: 120 },
+      { file: "Lyn_Lapid_'the_alternative'_Lyrics_[Color_Coded_Eng]_ShadowByYoongi.wav", title: "The Alternative", artist: "Lyn Lapid", length: "3:03", bpm: 156 },
+      { file: "Nano_-_Hysteria.wav", title: "Hysteria", artist: "Nano", length: "4:10", bpm: 105 },
+      { file: "Spoken_For_ft._Kasane_Teto.wav", title: "Spoken For (feat. Kasane Teto)", artist: "Flavor Folly", length: "4:14", bpm: 138 }
+    ]
+  },
+  {
+    id: "inkMix", name: "Ink Mix", subtitle: "Hopefully I got the right songs", color: "#db7093",
+    tracks: [
+      { file: "Love_In_A_Bottle_Sing-Along_-_Hazbin_Hotel_S2_Prime_Video.wav", title: "Love in a Bottle", artist: "Hazbin Hotel", length: "2:20", bpm: 101 },
+      { file: "Oshi_no_Ko_-_IDOL_ENGLISH_Ver_AmaLee.wav", title: "IDOL (English Ver.)", artist: "AmaLee", length: "3:32", bpm: 164 },
+      { file: "Writing_on_the_Wall_-_Will_Stetson_[MV]_【Kaveh_Fansong】.wav", title: "Writing on the Wall", artist: "Will Stetson", length: "4:36", bpm: 136 },
+      { file: "the_living_tombstone_-_lazy.wav", title: "Lazy", artist: "The Living Tombstone", length: "3:17", bpm: 182 },
+      { file: "みきとP_『_ロキ_』_MV.wav", title: "ロキ", artist: "みきとP", length: "3:50", bpm: 150 }
+    ]
+  },
+  {
+    id: "medoMix", name: "Medo Mix", subtitle: "They plan on adding more", color: "#e5a84b",
+    tracks: [
+      { file: "Rico_Nasty_-_You_Can't_Run_From_Me_Cyberpunk_Edgerunners_2_(Original_Series_Soundtrack).wav", title: "You Can't Run From Me", artist: "Rico Nasty", length: "3:56", bpm: 190 },
+      { file: "The_Larping_Tombstone_-_Looping_the_Rooms_(Larping_the_Rooms)_(Remix).wav", title: "Looping the Rooms (Remix)", artist: "The Larping Tombstone", length: "2:30", bpm: 160 }
     ]
   }
 ];
